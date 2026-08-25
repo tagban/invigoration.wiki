@@ -6,4 +6,6 @@ private servers, and the newer Stimpak-backed products (SC2, SC:Remastered, WC3:
 
 ## Pages
 
+- [[Setup Guide|Setup-Guide]] — how to configure a bot: connection, clan, trivia, icons, colors,
+  music, Discord bridge, and everything else in the config windows.
 - [[Commands]] — every chat command the bot supports, plus the right-click user-list actions.
